@@ -51,5 +51,5 @@ I'm an **AI Engineer**. I build AI-powered products, automations and integration
 ## 📫 Contact
 
 - GitHub: [@KamilaKuyanova](https://github.com/KamilaKuyanova)
-- Email: <!-- add your work email -->
-- Telegram: <!-- @username -->
+- Email: [kuyanovakamila69@gmail.com](mailto:kuyanovakamila69@gmail.com)
+- Telegram: [@dollluv](https://t.me/dollluv)
