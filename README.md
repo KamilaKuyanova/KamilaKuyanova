@@ -30,16 +30,16 @@ I'm an **AI Engineer**. I build AI-powered products, automations and integration
 | --- | --- | --- | --- |
 | **illustration-composer** | Web service that assembles compositions from a ready-made object library (40 vector illustrations from Figma). | TypeScript | [repo](https://github.com/KamilaKuyanova/illustration-composer) · [demo](https://kamilakuyanova.github.io/illustration-composer/) |
 | **currency-transfer-service** | Money transfer service: registration and JWT auth, conversion at live rates, commission calculation, idempotent transfers, audit log, EN/RU, Docker. | Python, Docker | [repo](https://github.com/KamilaKuyanova/currency-transfer-service) |
-| **Strategic-Roadmap-Simulator** | Strategic roadmap simulator. | TypeScript | [repo](https://github.com/KamilaKuyanova/Strategic-Roadmap-Simulator) |
-| **FITBOT** | Fitness project. | TypeScript | [repo](https://github.com/KamilaKuyanova/FITBOT) |
-| **Pulse-Application** | Pulse application. | JavaScript | [repo](https://github.com/KamilaKuyanova/Pulse-Application) |
+| **Strategic-Roadmap-Simulator** | Desktop app to design, test and stress-test a business strategy: scenario switcher, insights panel, 3D visualisation and an AI strategy assistant. | TypeScript, React, Electron, Three.js | [repo](https://github.com/KamilaKuyanova/Strategic-Roadmap-Simulator) |
+| **FITBOT** | AI stylist app: wardrobe management with clothing uploads and an AI chat assistant. Web client, Node.js backend and an Expo mobile version. | TypeScript, React, Node.js, Expo | [repo](https://github.com/KamilaKuyanova/FITBOT) |
+| **Pulse-Application** | Mobile-style app for tracking personal energy and focus: daily check-ins, energy forecast, focus modes and weekly replay with animated glass UI. | React, Vite, Supabase | [repo](https://github.com/KamilaKuyanova/Pulse-Application) |
 
 ### Games
 
 | Project | Description | Stack | Links |
 | --- | --- | --- | --- |
 | **Capybara-Game** | 2D Unity game: a capybara explores levels, collects items and survives by eating oranges. | Unity 2022.3, C# | [repo](https://github.com/KamilaKuyanova/Capybara-Game) |
-| **Capybara-Game-Landing-Page** | Landing page for Capybara Adventures. | CSS | [repo](https://github.com/KamilaKuyanova/Capybara-Game-Landing-Page) |
+| **Capybara-Game-Landing-Page** | Static landing page for Capybara Adventures with About, Features, Screenshots and Contact sections. | HTML, CSS | [repo](https://github.com/KamilaKuyanova/Capybara-Game-Landing-Page) |
 
 ### Learning
 
